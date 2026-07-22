@@ -61,11 +61,21 @@ nav ul {
 	overflow: hidden;
 }
 
-.right img {
-	float: left;
+.right table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.right td {
 	width: 33.333%;
-	/*height: auto;*/
 	border: 2px solid black;
+	padding: 0;
+}
+
+.right td img {
+	display: block;
+	width: 100%;
+	height: auto;
 }
 
 .right h2 {
@@ -96,12 +106,5 @@ footer {
 	padding: 0.3em 0.5em;
 	border-radius: 5px;
 }
-
-/*
-Доделайте оформление css так, что бы максимально подходило под
-дизайн картинки с использованием технологии флоат
-
-Пока таблицы не используем и index не меняем
- */
 
 
