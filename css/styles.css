@@ -55,20 +55,26 @@ nav ul {
 	float: right;
 	width: 50%;
 	margin-left: 1%;
+
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+
 	border: 1px solid #eedb00;
 	border-radius: 0 0 16px 16px;
-	background-color: rgba(0,0,0, 0.4);
-	overflow: hidden;
+	background-color: rgba(0,0,0,0.4);
 }
 
 .right img {
-	float: left;
-	width: 33.333%;
-	/*height: auto;*/
+	display: block;
+	width: calc(100% / 3);
+
 	border: 2px solid black;
 }
 
 .right h2 {
+	width: 100%;
+
 	text-align: center;
 	font-size: 0.9em;
 	padding: 0.2em;
